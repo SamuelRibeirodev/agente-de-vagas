@@ -49,7 +49,7 @@ Tudo roda de graça, na nuvem do Google, mesmo com o computador desligado.
 1. Acesse **https://script.google.com** com a conta Google do Gmail que vai receber as vagas.
 2. Clique em **Novo projeto**.
 3. No topo, clique em **Projeto sem título** e renomeie para `Agente de Vagas`.
-4. Já existe um arquivo `Código.gs`. Renomeie para `Config` (clique nos 3 pontinhos ao lado do nome → **Renomear**). O Apps Script coloca o `.gs` sozinho.
+4. Já existe um arquivo `Código.gs`. Renomeie para `Config` (clique nos 3 pontinhos ao lado do nome → **Renomear**). Digite só `Config`: o Apps Script acrescenta o `.gs` sozinho e **mostra** `Config.gs` na lista. Isso é o certo, não tente tirar.
 5. Apague o conteúdo dele e cole o conteúdo de `Config.gs`.
 6. Para cada um dos outros arquivos, clique no **+** ao lado de "Arquivos" → **Script**, dê o nome (sem `.gs`) e cole o conteúdo:
    - `Main`
@@ -147,7 +147,9 @@ As "Propriedades do script" são um cofre do projeto: guardam as chaves **fora d
 Teste cada peça separadamente antes de ligar o agente.
 
 1. Abra o arquivo **Testes**.
-2. No topo do editor, ao lado do botão **▶ Executar**, há uma lista de funções. Escolha a função e clique em **Executar**.
+2. Na **barra logo acima do código** (a mesma dos botões de desfazer ↶ e salvar 💾) ficam, da esquerda para a direita: **▷ Executar**, **Depurar** e uma **caixinha com o nome de uma função** ▾. Se não aparecerem, a janela está estreita: maximize o navegador ou diminua o zoom (`Ctrl -`).
+   - Clique na caixinha ▾ e escolha a função (ex.: `testarBuscaGmail`).
+   - Clique em **▷ Executar**.
 3. O resultado aparece embaixo, em **Registro de execução**.
 
 ### Na primeira vez: autorização
